@@ -1,0 +1,90 @@
+body {
+    font-family: Times New Roman;
+    text-align: center;
+    margin: 20px;
+    background: #f8eb75;
+}
+h1 {
+    color: #053070;
+    font-size: 44px;
+    font-weight: bold;
+}
+input, select, button {
+    margin: 10px;
+    padding: 10px;
+    border-radius: 3px;
+    font-size: 16px;
+    background: #b8f0f7;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+li {
+    background:rgb(244, 179, 179);
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+}
+button {
+    cursor: pointer;
+    border: none;
+    background: #be5cd4;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+}
+button:hover {
+    background: #9b0bb1;
+}
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* ------------------------------
+   MOBILE RESPONSIVE DESIGN
+--------------------------------*/
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+    }
+
+    input[type="text"],
+    select {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 8px;
+        font-size: 18px;
+    }
+
+    ul li {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    ul li button {
+        width: 100%;
+        margin-top: 6px;
+    }
+
+    #quote {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
